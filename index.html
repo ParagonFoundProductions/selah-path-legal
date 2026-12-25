@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selah Path — Daily Bible Quest &amp; Sanctuary</title>
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <style>
+    :root {
+      --bg: #FBF7EF;
+      --card: #FFFFFF;
+      --border: #E5DCCB;
+      --olive: #2E6F4E;
+      --olive-dark: #1F4F37;
+      --gold: #D99429;
+      --ink: #222620;
+      --muted: #5D6358;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .hero {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 6px 0 var(--border);
+    }
+    .banner {
+      width: 100%;
+      display: block;
+    }
+    .hero-body {
+      padding: 26px 28px 30px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+    .brand img {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.9rem;
+      color: var(--olive);
+    }
+    .subtitle {
+      margin: 2px 0 0;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 22px;
+    }
+    .card-link {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 20px;
+      box-shadow: 0 3px 0 var(--border);
+      transition: transform 0.12s ease;
+    }
+    .card-link:hover {
+      transform: translateY(-2px);
+      border-color: var(--olive);
+    }
+    .card-link h2 {
+      margin: 0 0 4px;
+      font-size: 1.05rem;
+      color: var(--olive-dark);
+    }
+    .card-link p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    footer code {
+      background: #F3ECE0;
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <img class="banner" src="assets/banner.png" alt="Selah Path — Daily Bible Quests and Sanctuary" />
+      <div class="hero-body">
+        <div class="brand">
+          <img src="assets/icon.png" alt="Selah Path App Icon" />
+          <div>
+            <h1>Selah Path</h1>
+            <p class="subtitle">Daily Bible Quests, Peaceful Sanctuary &amp; Full 66-Book Offline Bible</p>
+          </div>
+        </div>
+        <p>Walk through Scripture one peaceful, rewarding step at a time—featuring bite-sized quests across Genesis to Revelation, a growing olive garden sanctuary, weekly fellowship leagues, and the complete public-domain WEB &amp; KJV Bible offline.</p>
+      </div>
+    </section>
+
+    <div class="grid">
+      <a class="card-link" href="privacy-policy.html">
+        <h2>Privacy Policy</h2>
+        <p>Offline-first data practices, anonymous leagues, RevenueCat billing &amp; rights.</p>
+      </a>
+      <a class="card-link" href="terms-of-service.html">
+        <h2>Terms of Service</h2>
+        <p>Selah Plus subscription terms, renewals, conduct &amp; Scripture attributions.</p>
+      </a>
+      <a class="card-link" href="delete-account.html">
+        <h2>Delete Account &amp; Data</h2>
+        <p>Step-by-step instructions to permanently delete your profile and local data.</p>
+      </a>
+    </div>
+
+    <footer>
+      Selah Path (<code>com.selahpath.biblequest</code>) · Support: <code>info@paragonfound.com</code>
+    </footer>
+  </div>
+</body>
+</html>
